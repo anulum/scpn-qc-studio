@@ -5,14 +5,43 @@ Commercial license available
 © Code 2020–2026 Miroslav Šotek. All rights reserved.
 ORCID: 0009-0009-3560-0851
 Contact: www.anulum.li | protoscience@anulum.li
-SCPN-QC-STUDIO — repository construction preview
+SCPN-QC-STUDIO — repository foundation
 -->
+
 # Architecture
 
-Interactive Quantum Workbench views for device capability, calibration, experiment results and their underlying evidence.
+## Current executable surface
 
-Source layout: `src/scpn_qc_studio`. Planned direct package dependencies: SCPN-QC-CONTRACTS, SCPN-QC-CORE, SCPN-QC-AD, SCPN-QC-SIM, SCPN-QC-COMPILER, SCPN-QC-QNODE, SCPN-QC-HAL, SCPN-QC-MITIGATION, SCPN-QC-QEC, SCPN-QC-CONTROL, SCPN-QC-ANALYSIS, SCPN-QC-LEARN, SCPN-QC-APPS.
+The checkout contains:
+- repository validation tooling;
+- dedicated tests;
+- workflow definitions;
+- native documentation.
 
-Open an exported dataset/model/device dossier on a clean client and navigate from plotted residual to source, epoch and score verdict.
+No domain component of SCPN QC Studio is implemented yet. The metadata keeps domain capabilities, claims and qualified record formats empty.
 
-See [boundary decision](docs/adr/0001-repository-boundary.md).
+## Intended data flow
+
+1. **Select.** A user selects one experiment; linked views read the same evidence.
+2. **Bind.** Each view binds to the evidence pack it shows, by digest.
+3. **Annotate.** User notes are kept with the evidence they were made on.
+4. **Export.** Exports carry the digests of their evidence; withdrawn evidence invalidates the view.
+
+## Ownership
+
+**This project owns** the planned SCPN QC Studio records and their boundary rules.
+
+**Owned elsewhere:**
+
+| Responsibility | Owner |
+|---|---|
+| the Studio platform | SCPN Studio |
+| evidence packs | QPU Result Pack |
+| execution | SCPN QC HAL |
+
+## Interpretation
+
+- **Stale is visible.** A view whose evidence changed says so.
+- **Annotations survive.** User work is kept across evidence changes.
+
+Read [the documentation architecture](docs/ARCHITECTURE.md) for the planned records, domain rules and schema identifiers.

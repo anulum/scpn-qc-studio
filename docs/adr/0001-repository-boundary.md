@@ -5,14 +5,40 @@ Commercial license available
 © Code 2020–2026 Miroslav Šotek. All rights reserved.
 ORCID: 0009-0009-3560-0851
 Contact: www.anulum.li | protoscience@anulum.li
-SCPN-QC-STUDIO — repository construction preview
+SCPN-QC-STUDIO — repository foundation
 -->
-# Repository boundary
 
-Status: proposed construction profile.
+# Decision: keep the quantum Studio vertical in SCPN QC Studio
 
-Interactive Quantum Workbench views for device capability, calibration, experiment results and their underlying evidence.
+## Context
 
-Open an exported dataset/model/device dossier on a clean client and navigate from plotted residual to source, epoch and score verdict.
+Interactive views change often and depend on the Studio platform; the libraries they display must not depend on them. A separate vertical that reads evidence by digest keeps views honest about what they show and keeps the libraries free of interface code.
 
-Acceptance requires this independent check: Use a real browser and accessible names. Withdraw or replace the underlying pack mid-session; invalidate stale views while preserving user annotations and export provenance.
+## Decision
+
+**What SCPN QC Studio owns:**
+- view definition;
+- evidence binding;
+- annotation;
+- export provenance.
+
+**What it imports:** only the public interfaces of the stable members and the Studio platform contract.
+
+**Owned elsewhere:**
+
+| Responsibility | Owner |
+|---|---|
+| the Studio platform | SCPN Studio |
+| evidence packs | QPU Result Pack |
+| execution | SCPN QC HAL |
+
+## Consequences
+
+**What can be qualified now:** repository governance and validation tooling, before domain code exists.
+
+**What it cannot qualify:** unimplemented schemas, checks or records.
+
+**Architectural consequences:**
+- Views read evidence by digest and invalidate on change.
+- No library imports Studio code.
+- A dependency between the group's repositories is a pinned local release (a wheel and its digest), never a sibling path or an editable install, and it points one way only.
