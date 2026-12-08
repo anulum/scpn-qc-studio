@@ -17,6 +17,7 @@ Interactive views change often and depend on the Studio platform; the libraries 
 ## Decision
 
 **What SCPN QC Studio owns:**
+
 - view definition;
 - evidence binding;
 - annotation;
@@ -39,6 +40,7 @@ Interactive views change often and depend on the Studio platform; the libraries 
 **What it cannot qualify:** unimplemented schemas, checks or records.
 
 **Architectural consequences:**
+
 - Views read evidence by digest and invalidate on change.
 - No library imports Studio code.
 - A dependency between the group's repositories is a pinned local release (a wheel and its digest), never a sibling path or an editable install, and it points one way only.

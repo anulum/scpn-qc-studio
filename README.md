@@ -33,6 +33,7 @@ SCPN QC Studio is part of the **SCPN Quantum Computing Systems** group (SCPN-QUA
 There is no serve or export command, no registered record format, and no view, annotation or export.
 
 **What does not exist yet:**
+
 - a view or its CI;
 - an evidence binding or annotation record;
 - an export;
@@ -61,6 +62,7 @@ There is no serve or export command, no registered record format, and no view, a
 **Downstream:** Studio users; nothing in the group imports it.
 
 **Explicit non-claims and operating boundaries:**
+
 - When the evidence beneath a view is withdrawn or replaced, the view is invalidated; annotations and export provenance are kept.
 - Views show evidence; they do not create it.
 - Accessibility is tested with a real browser and accessible names.
@@ -69,6 +71,7 @@ There is no serve or export command, no registered record format, and no view, a
 ## Current tooling
 
 Repository controls inspect:
+
 - metadata and source attribution;
 - workflows and dependency alignment;
 - native documentation and repository inventory;
@@ -91,6 +94,7 @@ None of the planned record schemas is registered or qualified by this foundation
 Read [Architecture](ARCHITECTURE.md), [support](SUPPORT.md), [security reporting](SECURITY.md) and [citation metadata](CITATION.cff).
 
 **Not claimed:**
+
 - a hosted service, released package or DOI;
 - a public CI status;
 - a view, an annotation or an export.
@@ -116,6 +120,7 @@ Source is licensed under [AGPL-3.0-or-later](LICENSE). A commercial licence is a
 </p>
 
 ## Text and data mining reservation
+
 The rightsholder, Miroslav Šotek (ANULUM), expressly reserves the use of the
 works in this repository for text and data mining, including the collection of
 this content for, and its use in, training, fine-tuning or evaluating machine

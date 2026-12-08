@@ -13,6 +13,7 @@ SCPN-QC-STUDIO — repository foundation
 ## Current foundation
 
 **Being qualified:**
+
 - repository identity and legal texts;
 - architecture and governance;
 - native documentation;
@@ -27,12 +28,14 @@ SCPN-QC-STUDIO — repository foundation
 3. **Withdrawal and replacement** handled during a live session.
 
 **Enrolled with every implementation change:**
+
 - strict native typing and linting;
 - native documentation;
 - meaningful statement and branch coverage;
 - affected boundary tests and benchmarks.
 
 **Requires its own evidence and explicit approval:**
+
 - moving any source from SCPN Quantum Control;
 - public activation and release.
 

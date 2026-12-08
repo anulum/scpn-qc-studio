@@ -23,11 +23,13 @@ Foundation qualification is in progress.
 ## Future domain inputs
 
 **Supplied data, with no authority.** The following inputs are treated strictly as supplied data:
+
 - evidence packs;
 - user annotations;
 - export requests.
 
 They grant no authority to:
+
 - show withdrawn evidence as current;
 - write evidence;
 - drop a user annotation.
