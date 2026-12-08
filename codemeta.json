@@ -14,6 +14,7 @@
     }
   ],
   "codeRepository": "https://github.com/anulum/scpn-qc-studio",
+  "datePublished": "2026-12-08",
   "description": "Architecture-only repository validation tooling and design for the quantum vertical of SCPN Studio: device, calibration and result views bound to evidence by digest, with annotations and export provenance. No view or record schema is released.",
   "developmentStatus": "https://www.repostatus.org/#concept",
   "issueTracker": "https://github.com/anulum/scpn-qc-studio/issues",
@@ -29,5 +30,6 @@
     "Python"
   ],
   "type": "SoftwareSourceCode",
-  "url": "https://anulum.li/"
+  "url": "https://anulum.li/",
+  "version": "0.1.0"
 }
