@@ -15,9 +15,9 @@
   "qualified_owned_schema_ids": [],
   "repository_name": "SCPN-QC-STUDIO",
   "tooling_python": {
-    "actual_version": "3.13.16",
+    "actual_version": "3.13.18",
     "design_baseline": "3.13",
-    "development_lock_sha256": "14de3165d85d651531a11c8804a8a172df363523589e47b374ee514898b08e86",
+    "development_lock_sha256": "bc3075ef9fb0d77c986e46fe0c0995334475160efa2d1d80ddf1b9cce552b03a",
     "supported_range": ">=3.13.16,<3.14"
   },
   "validation_profile": {
